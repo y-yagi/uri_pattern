@@ -24,7 +24,7 @@ GEM
       watchcat (~> 0.6)
     logger (1.7.0)
     memory_profiler (1.1.0)
-    power_assert (3.1.0)
+    power_assert (3.1.1)
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
@@ -49,7 +49,7 @@ GEM
       io-console (~> 0.5)
     stackprof (0.2.28)
     stringio (3.2.0)
-    test-unit (3.7.9)
+    test-unit (3.8.0)
       power_assert
     tsort (0.2.0)
     uri (1.1.1)
@@ -88,7 +88,7 @@ CHECKSUMS
   irb-reload (0.2.0) sha256=d55868a9e5ef969dbd7691b02093d7752b175e7cda587583ac235f68685deba3
   logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
   memory_profiler (1.1.0) sha256=79a17df7980a140c83c469785905409d3027ca614c42c086089d128b805aa8f8
-  power_assert (3.1.0) sha256=fefe98ed5d3140628138f3f9f9194d6ece01f1320e69700d3c928adca7518251
+  power_assert (3.1.1) sha256=1a3acbcc0d6a9da20d95b548841073c871729a6f0b8ce3e6c66d669187144fab
   pp (0.6.4) sha256=dfcb0fce700c41456265922884f9fe195d7fbb0674a3578e6c0f69588e82b570
   prettyprint (0.2.1) sha256=d555d57ea6d7cf001d4774b693546a6bd88bec1e778ddffb5c60b68ceec4b7d4
   prism (2.1.0) sha256=1c0a7c6dea0e93183390fb123f007564dbe663198e2f86ad87204151147601f3
@@ -101,7 +101,7 @@ CHECKSUMS
   reline (0.7.0) sha256=5b012d8e55dbf9d450f12bde2cf7d15ff546ae80b3f8f3b30e570d431815583d
   stackprof (0.2.28) sha256=4ec2ace02f386012b40ca20ef80c030ad711831f59511da12e83b34efb0f9a04
   stringio (3.2.0) sha256=c37cb2e58b4ffbd33fe5cd948c05934af997b36e0b6ca6fdf43afa234cf222e1
-  test-unit (3.7.9) sha256=c4c555038bcc3d12157f5fc4bd57366ecd5bef55ea0fd8457e726af768f5d857
+  test-unit (3.8.0) sha256=1ceb3b2b20516084c136c22f3d560e6ed5095cf858ab71d2c5a6321112b6f082
   tsort (0.2.0) sha256=9650a793f6859a43b6641671278f79cfead60ac714148aabe4e3f0060480089f
   uri (1.1.1) sha256=379fa58d27ffb1387eaada68c749d1426738bd0f654d812fcc07e7568f5c57c6
   uri-idna (0.3.1) sha256=c8601a9ca545670a763f5a7c56c99d7072bc2b1f6d83df63e6f35c264b609823
