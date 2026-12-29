@@ -52,9 +52,9 @@ GEM
     test-unit (3.8.0)
       power_assert
     tsort (0.2.0)
-    uri (1.1.1)
+    uri (1.1.4)
     uri-idna (0.3.1)
-    uri-whatwg_parser (0.3.3)
+    uri-whatwg_parser (0.5.0)
       uri (>= 1.0.0)
       uri-idna
     watchcat (0.6.1)
@@ -103,9 +103,9 @@ CHECKSUMS
   stringio (3.2.0) sha256=c37cb2e58b4ffbd33fe5cd948c05934af997b36e0b6ca6fdf43afa234cf222e1
   test-unit (3.8.0) sha256=1ceb3b2b20516084c136c22f3d560e6ed5095cf858ab71d2c5a6321112b6f082
   tsort (0.2.0) sha256=9650a793f6859a43b6641671278f79cfead60ac714148aabe4e3f0060480089f
-  uri (1.1.1) sha256=379fa58d27ffb1387eaada68c749d1426738bd0f654d812fcc07e7568f5c57c6
+  uri (1.1.4) sha256=06e7fcaad4d0798128e6e083cd41f73fcfcc2e287b69bbcdabd8a61b01dc5099
   uri-idna (0.3.1) sha256=c8601a9ca545670a763f5a7c56c99d7072bc2b1f6d83df63e6f35c264b609823
-  uri-whatwg_parser (0.3.3) sha256=0ee03e46651e53ee1d3c591fdf93c73f227c979dc253ec97569a986fae5e3b25
+  uri-whatwg_parser (0.5.0) sha256=5a18505d7c51bfabddc85145eccdf3970b3d18aeeeba1c71bec2d832d1c4a096
   uri_pattern (0.1.0)
   watchcat (0.6.1) sha256=abfe240ff41cdbbd4b3d2fadbaba4bc6a7fc99496b19a76eb8adb92e672f31b9
   watchcat (0.6.1-x86_64-linux) sha256=a79239e6189fcd575e8b9f0940bf3e87d5a9477c165d96498a748abc78df2c67
